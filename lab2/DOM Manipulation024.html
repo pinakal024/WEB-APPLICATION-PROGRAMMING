@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dom Manipulation024</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 30px;
+            width: 350px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        p {
+            font-size: 25px;
+            color: black;
+        }
+
+        input {
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <p id="message">Welcome to JavaScript Lab!</p>
+
+        <input type="text" id="newText" placeholder="Enter new text">
+
+        <br>
+
+        <button onclick="changeText()">Change Text</button>
+        <button onclick="changeColor()">Change Color</button>
+    </div>
+
+    <script>
+        function changeText() {
+            let text = document.getElementById("newText").value;
+
+            if (text != "") {
+                document.getElementById("message").innerHTML = text;
+            }
+            else {
+                alert("Please enter some text!");
+            }
+        }
+
+        function changeColor() {
+            let p = document.getElementById("message");
+
+            if (p.style.color == "red") {
+                p.style.color = "black";
+            }       
+            else {
+                p.style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+</html>

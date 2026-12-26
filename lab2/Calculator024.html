@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator024</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e0e7ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .calculator {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 320px;
+            box-shadow: 0 5px 20px #aaa;
+        }
+
+        h1 {
+            text-align: center;
+            color: #4338ca;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #6366f1;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #4338ca;
+        }
+
+        #result {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>Simple Calculator</h1>
+
+        <label>Number 1</label>
+        <input type="number" id="num1" placeholder="Enter first number">
+
+        <label>Number 2</label>
+        <input type="number" id="num2" placeholder="Enter second number">
+
+        <div class="buttons">
+            <button onclick="calculate('+')">Add</button>
+            <button onclick="calculate('-')">Subtract</button>
+            <button onclick="calculate('*')">Multiply</button>
+            <button onclick="calculate('/')">Divide</button>
+        </div>
+
+        <p id="result"></p>
+    </div>
+
+    <script>
+        function calculate(op) {
+            let a = document.getElementById("num1").value;
+            let b = document.getElementById("num2").value;
+            let result = document.getElementById("result");
+
+            if (a === "" || b === "") {
+                result.innerHTML = "Enter both numbers!";
+                return;
+            }
+
+            a = Number(a);
+            b = Number(b);
+
+            let answer;
+
+            if (op == '+')
+                answer = a + b;
+            else if (op == '-')
+                answer = a - b;
+            else if (op == '*')
+                answer = a * b;
+            else if (op == '/') {
+                if (b == 0) {
+                    result.innerHTML = "Cannot divide by zero!";
+                    return;
+                }
+                answer = a / b;
+            }
+
+            result.innerHTML = "Result: " + answer;
+        }
+    </script>
+
+</body>
+</html>
