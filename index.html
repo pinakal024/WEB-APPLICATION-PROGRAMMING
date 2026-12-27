@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Web Application Programming lab exercises and programs.">
+  <title>Web Application Programming Labs</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172033; background: #f3f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(960px, calc(100% - 2rem)); margin: 0 auto; padding: 4rem 0; }
+    header { margin-bottom: 2rem; }
+    h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 5vw, 3rem); }
+    header p { color: #536078; font-size: 1.1rem; }
+    .labs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    section { padding: 1.5rem; background: #fff; border: 1px solid #dce3ef; border-radius: 1rem; box-shadow: 0 8px 24px #1720330a; }
+    h2 { margin-top: 0; }
+    ul { margin-bottom: 0; padding-left: 1.25rem; }
+    li + li { margin-top: .65rem; }
+    a { color: #174ea6; text-underline-offset: .2em; }
+    a:hover { color: #102f68; }
+    .folder-link { display: inline-block; margin-bottom: 1rem; font-weight: 700; }
+    footer { margin-top: 2rem; color: #536078; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Web Application Programming</h1>
+      <p>Browse the lab folders or open any program directly.</p>
+    </header>
+    <div class="labs">
+      <section aria-labelledby="lab1-title">
+        <h2 id="lab1-title">Lab 1</h2>
+        <a class="folder-link" href="lab1/">Open Lab 1 folder</a>
+        <ul>
+          <li><a href="lab1/index.html.html">Personal CV</a></li>
+        </ul>
+      </section>
+      <section aria-labelledby="lab2-title">
+        <h2 id="lab2-title">Lab 2</h2>
+        <a class="folder-link" href="lab2/">Open Lab 2 folder</a>
+        <ul>
+          <li><a href="lab2/Calculator024.html">Calculator</a></li>
+          <li><a href="lab2/DOM%20Manipulation024.html">DOM Manipulation</a></li>
+          <li><a href="lab2/Local%20Storage024.html">Local Storage</a></li>
+          <li><a href="lab2/Registration%20Form024.html">Registration Form</a></li>
+        </ul>
+      </section>
+    </div>
+    <footer>Hosted with GitHub Pages.</footer>
+  </main>
+</body>
+</html>
